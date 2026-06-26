@@ -1,0 +1,17 @@
+Organizing: /Users/me/Downloads
+--------------------------------------------------
+Found 15 files to organize.
+
+Created folder: Images/
+  photo1.jpg -> Images/
+  screenshot.png -> Images/
+Created folder: Documents/
+  report.pdf -> Documents/
+
+==================================================
+SUMMARY
+==================================================
+Files organized: 15
+By category:
+  Documents: 5 files
+  Images: 4 files
